@@ -4,9 +4,6 @@ inputs:
   package_directory:
     description: The directory to publish from
     required: true
-  npm_token:
-    description: The NPM token for publishing
-    required: true
 runs:
   using: composite
   steps:
@@ -19,5 +16,3 @@ runs:
           npm publish
         fi
       shell: bash
-      env:
-        NODE_AUTH_TOKEN: ${{ inputs.npm_token }}
